@@ -1,0 +1,2 @@
+n_states,n_positive,n_monotone,global_min_ocv_V,global_min_step_dV_mV,worst_state_id,worst_total_drop_mV,worst_max_drop_mV
+36,36,18,2.7114171137094973,-1.6727911967842068,D5_Cell02_new,434.98691483472476,1.6601459914409311

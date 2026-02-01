@@ -1,0 +1,6 @@
+scenario,top1_by_mean,top2_by_mean,top3_by_mean,top1_freq_of_top1_by_mean
+standby,u_Q,u_k,u_CPU,1.0
+browsing,u_CPU,u_Q,u_k,1.0
+video,u_CPU,u_Q,u_k,1.0
+navigation,u_CPU,u_Q,u_k,1.0
+gaming,u_CPU,u_Q,u_k,1.0

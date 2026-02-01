@@ -1,0 +1,61 @@
+behavior,description,scenario,baseline_tte_h,new_tte_h,tte_gain_h,tte_gain_pct
+Reduce brightness 50%,Reduce screen brightness by 50%,standby,4.85,5.166444740346205,0.3164447403462054,6.524633821571246
+Reduce brightness 50%,Reduce screen brightness by 50%,browsing,3.632,3.9501876121594437,0.3181876121594436,8.76067214095384
+Reduce brightness 50%,Reduce screen brightness by 50%,video,2.877,3.1528767123287667,0.27587671232876687,9.589041095890405
+Reduce brightness 50%,Reduce screen brightness by 50%,navigation,2.565,2.73570819112628,0.17070819112628,6.655290102389078
+Reduce brightness 50%,Reduce screen brightness by 50%,gaming,2.13,2.220600500417014,0.09060050041701428,4.253544620517102
+Reduce brightness 30%,Reduce screen brightness by 30%,standby,4.85,5.035037633013236,0.18503763301323595,3.8152089281079604
+Reduce brightness 30%,Reduce screen brightness by 30%,browsing,3.632,3.8164489791629452,0.18444897916294511,5.078441056248484
+Reduce brightness 30%,Reduce screen brightness by 30%,video,2.877,3.0364116094986806,0.15941160949868083,5.54089709762533
+Reduce brightness 30%,Reduce screen brightness by 30%,navigation,2.565,2.6647689494680855,0.09976894946808557,3.8896276595744794
+Reduce brightness 30%,Reduce screen brightness by 30%,gaming,2.13,2.1834508774807286,0.05345087748072874,2.509430867639839
+Enable dark mode,Use dark mode (OLED screens),standby,4.85,4.971809328549462,0.12180932854946214,2.511532547411588
+Enable dark mode,Use dark mode (OLED screens),browsing,3.632,3.7529190518506272,0.12091905185062712,3.3292690487507492
+Enable dark mode,Use dark mode (OLED screens),video,2.877,2.9813471502590674,0.1043471502590676,3.62694300518136
+Enable dark mode,Use dark mode (OLED screens),navigation,2.565,2.630661306202822,0.06566130620282218,2.559894978667532
+Enable dark mode,Use dark mode (OLED screens),gaming,2.13,2.165338321405335,0.035338321405335105,1.6590761223161943
+Disable background apps,Close unnecessary background apps,standby,4.85,5.563521651849728,0.713521651849728,14.711786636076862
+Disable background apps,Close unnecessary background apps,browsing,3.632,4.099785528840727,0.46778552884072644,12.879557512134543
+Disable background apps,Close unnecessary background apps,video,2.877,3.2168614077262814,0.3398614077262816,11.813048582769614
+Disable background apps,Close unnecessary background apps,navigation,2.565,2.8713757976043883,0.3063757976043884,11.944475540132093
+Disable background apps,Close unnecessary background apps,gaming,2.13,2.3698264352469955,0.23982643524699565,11.259457053849564
+Disable background sync,Disable auto-sync for apps,standby,4.85,5.254319917664264,0.40431991766426467,8.336493147716805
+Disable background sync,Disable auto-sync for apps,browsing,3.632,3.8989200678446445,0.2669200678446444,7.34912081070056
+Disable background sync,Disable auto-sync for apps,video,2.877,3.071716082467622,0.19471608246762218,6.768025111839493
+Disable background sync,Disable auto-sync for apps,navigation,2.565,2.7404431718626463,0.17544317186264635,6.839889741233773
+Disable background sync,Disable auto-sync for apps,gaming,2.13,2.267694404224512,0.1376944042245123,6.46452601993015
+Switch to WiFi (from cellular),Use WiFi instead of cellular data,standby,4.85,5.11668143646875,0.2666814364687502,5.49858631894331
+Switch to WiFi (from cellular),Use WiFi instead of cellular data,browsing,3.632,3.785383749530996,0.15338374953099576,4.223120857130946
+Switch to WiFi (from cellular),Use WiFi instead of cellular data,video,2.877,2.969898422660831,0.09289842266083115,3.229003220744908
+Switch to WiFi (from cellular),Use WiFi instead of cellular data,navigation,2.565,2.6366103367460214,0.07161033674602146,2.7918259939969436
+Switch to WiFi (from cellular),Use WiFi instead of cellular data,gaming,2.13,2.1759561948349133,0.04595619483491342,2.1575678326250403
+Enable airplane mode,Turn on airplane mode,standby,4.85,5.49618666636447,0.6461866663644704,13.323436419885981
+Enable airplane mode,Turn on airplane mode,browsing,3.632,3.9972265938830986,0.3652265938830985,10.055798289732888
+Enable airplane mode,Turn on airplane mode,video,2.877,3.095478900819866,0.21847890081986643,7.593983344451383
+Enable airplane mode,Turn on airplane mode,navigation,2.565,2.732531506674195,0.16753150667419492,6.531442755329242
+Enable airplane mode,Turn on airplane mode,gaming,2.13,2.2365022365022362,0.10650223650223634,5.000105000104993
+Disable GPS,Turn off location services,standby,4.85,4.851455436630989,0.0014554366309891265,0.030009002700803755
+Disable GPS,Turn off location services,browsing,3.632,3.632726545309062,0.000726545309061688,0.02000400080015563
+Disable GPS,Turn off location services,video,2.877,2.8775755151030205,0.000575515103020674,0.02000400080015563
+Disable GPS,Turn off location services,navigation,2.565,2.565513102620524,0.000513102620523842,0.02000400080015563
+Disable GPS,Turn off location services,gaming,2.13,2.1302130213021298,0.0002130213021298566,0.010001000100001711
+Reduce CPU performance,Enable power-saving CPU mode,standby,4.85,5.259961390798863,0.4099613907988635,8.452812181419866
+Reduce CPU performance,Enable power-saving CPU mode,browsing,3.632,3.9525519643051474,0.3205519643051473,8.825769942322337
+Reduce CPU performance,Enable power-saving CPU mode,video,2.877,3.160010544352181,0.2830105443521811,9.83700188919643
+Reduce CPU performance,Enable power-saving CPU mode,navigation,2.565,2.8488604558176727,0.2838604558176727,11.06668443733616
+Reduce CPU performance,Enable power-saving CPU mode,gaming,2.13,2.4083035593143682,0.27830355931436834,13.065894803491474
+Lower refresh rate (60Hz),Switch from 120Hz to 60Hz,standby,4.85,4.991997365048814,0.14199736504881422,2.9277807226559593
+Lower refresh rate (60Hz),Switch from 120Hz to 60Hz,browsing,3.632,3.761917832339857,0.12991783233985688,3.577032828740556
+Lower refresh rate (60Hz),Switch from 120Hz to 60Hz,video,2.877,2.9813471502590674,0.1043471502590676,3.62694300518136
+Lower refresh rate (60Hz),Switch from 120Hz to 60Hz,navigation,2.565,2.6396764466764773,0.07467644667647733,2.9113624435273877
+Lower refresh rate (60Hz),Switch from 120Hz to 60Hz,gaming,2.13,2.175156243617499,0.04515624361749904,2.1200114374412715
+Combined: moderate saving,Moderate power saving combination,standby,4.85,5.637961499116526,0.787961499116526,16.24662884776342
+Combined: moderate saving,Moderate power saving combination,browsing,3.632,4.208818587403673,0.5768185874036731,15.881569036444754
+Combined: moderate saving,Moderate power saving combination,video,2.877,3.312722373829838,0.43572237382983836,15.145025159187986
+Combined: moderate saving,Moderate power saving combination,navigation,2.565,2.89843608750678,0.3334360875067799,12.999457602603503
+Combined: moderate saving,Moderate power saving combination,gaming,2.13,2.3555693178802084,0.2255693178802085,10.590108820667066
+Combined: aggressive saving,Aggressive power saving combination,standby,4.85,7.127740873552408,2.2777408735524087,46.96372935159605
+Combined: aggressive saving,Aggressive power saving combination,browsing,3.632,5.3120383777222,1.6800383777222003,46.25656326327645
+Combined: aggressive saving,Aggressive power saving combination,video,2.877,4.193816416670311,1.316816416670311,45.770469818224214
+Combined: aggressive saving,Aggressive power saving combination,navigation,2.565,3.642948444823179,1.0779484448231789,42.025280499928996
+Combined: aggressive saving,Aggressive power saving combination,gaming,2.13,2.952919647313259,0.8229196473132592,38.63472522597462

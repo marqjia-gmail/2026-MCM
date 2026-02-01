@@ -1,0 +1,7 @@
+device,battery_capacity,key_differences,model_adaptation,expected_challenges,transferability,ocv_model_applicable,k_coupling_applicable,component_decomposition
+Tablet,7000-10000 mAh,"Larger display, similar component mix","Scale Q_eff accordingly, adjust display power share",More variable usage patterns,High - same framework applies directly,True,True,True
+Smartwatch,200-500 mAh,"Always-on display, sensors dominant","Add sensor power components, smaller display factor",Continuous health monitoring workload,Medium - component weights need recalibration,True,True,True
+Laptop,50-100 Wh,"Much higher CPU/GPU power, variable workloads","Scale power levels, add thermal considerations",Wider range of use cases,High - same ODE structure applies,True,True,True
+Electric Vehicle,40-100 kWh,"Motor as primary load, regenerative braking",Replace component powers with drivetrain model,"Dynamic driving conditions, temperature effects",Medium - requires significant adaptation,True,False,True
+Wireless Earbuds,30-60 mAh,"Audio processing dominant, Bluetooth always on",Focus on audio codec and wireless power,"Very small capacity, high sensitivity",Medium - simplified component model,True,True,False
+Portable Power Bank,10000-30000 mAh,Conversion efficiency is key,Focus on charging/discharging efficiency,Variable load from connected devices,High - simpler model (no internal loads),True,True,False
